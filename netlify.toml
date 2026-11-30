@@ -1,0 +1,8 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+[[headers]]
+  for = "/name-filter.mjs"
+  [headers.values]
+    Content-Type = "text/javascript; charset=utf-8"

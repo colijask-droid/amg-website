@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amato Media Group</title>
+<meta name="description" content="Amato Media Group is a digital media and growth studio. Short-form video, social media, paid growth and brand design that help your business get seen.">
+<meta name="theme-color" content="#0E0F12">
+<meta property="og:title" content="Amato Media Group">
+<meta property="og:description" content="Digital media and growth studio. Content that moves your brand forward.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='26' fill='%230E0F12'/%3E%3Cg transform='translate(14 6) scale(.9)'%3E%3Cpath transform='translate(-11 0)' fill='%23A8101E' fill-rule='evenodd' d='M60 12 L106 108 L84 108 L76 90 L44 90 L36 108 L14 108 Z M60 46 L70 72 L50 72 Z'/%3E%3Cpath fill='%23F4F2EE' fill-rule='evenodd' d='M60 12 L106 108 L84 108 L76 90 L44 90 L36 108 L14 108 Z M60 46 L70 72 L50 72 Z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap">
+<style>
+:root {
+  /* Layout idea: left-aligned oversized type; one word per headline is cut in two and shifted, like the logo; crimson is saved for the closing panel. */
+  --bg: #0E0F12;
+  --bg-alt: #14161B;
+  --line: #2A2D34;
+  --ink: #F4F2EE;
+  --muted: #B4B7BF;
+  --crimson: #A8101E;
+  --btn: #C8102E;
+  --hot: #FF4D5E;
+  --display: 'Syne', 'Arial Black', system-ui, sans-serif;
+  --body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --gutter: clamp(16px, 4vw, 40px);
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--bg); scroll-padding-top: 88px; -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1.0625rem/1.65 var(--body); }
+img, svg { max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--display); margin: 0; line-height: 1.05; letter-spacing: -0.02em; text-wrap: balance; }
+h2 { font-weight: 700; font-size: clamp(2rem, 4.6vw, 3.5rem); }
+p { margin: 0; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.wrap { max-width: 1200px; margin: 0 auto; padding-inline: var(--gutter); }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.skip { position: absolute; left: -999px; top: 12px; z-index: 100; background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 8px; font-weight: 700; }
+.skip:focus { left: 16px; }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 0 26px; border-radius: 999px; border: 2px solid transparent; font: 700 1rem/1 var(--body); text-decoration: none; cursor: pointer; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease, background-color .2s ease; }
+.btn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s ease; }
+.btn:hover svg { transform: translateX(3px); }
+.btn-primary { background: var(--btn); color: #fff; }
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 28px -10px rgba(200, 16, 46, .8); }
+.btn-ghost { border-color: #4A4E57; color: var(--ink); }
+.btn-ghost:hover { border-color: var(--ink); }
+.btn-light { background: var(--ink); color: #0E0F12; }
+.btn-light:hover { transform: translateY(-2px); box-shadow: 0 10px 28px -10px rgba(0, 0, 0, .6); }
+.btn-outline-light { border-color: rgba(255, 255, 255, .7); color: #fff; }
+.btn-outline-light:hover { border-color: #fff; background: rgba(255, 255, 255, .08); }
+
+/* Header */
+.site-header { position: sticky; top: 0; z-index: 50; background: rgba(14, 15, 18, .9); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+.brand svg { width: 44px; height: 38px; flex: none; }
+.brand-text { display: flex; flex-direction: column; gap: 5px; line-height: 1; }
+.brand-name { font-weight: 800; font-size: 1.2rem; letter-spacing: .26em; }
+.brand-sub { font-weight: 600; font-size: .625rem; letter-spacing: .46em; color: var(--muted); }
+.menu-btn { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; background: none; border: 1px solid var(--line); border-radius: 12px; color: var(--ink); cursor: pointer; }
+.menu-btn svg { width: 22px; height: 22px; stroke: currentColor; stroke-width: 2; stroke-linecap: round; fill: none; }
+.menu { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; background: var(--bg); border-bottom: 1px solid var(--line); padding: 8px var(--gutter) 24px; }
+.menu.open { display: flex; }
+.menu a:not(.btn) { padding: 16px 0; border-bottom: 1px solid var(--line); text-decoration: none; font-weight: 600; }
+.menu .btn { margin-top: 20px; }
+@media (min-width: 860px) {
+  .menu-btn { display: none; }
+  .menu, .menu.open { display: flex; position: static; flex-direction: row; align-items: center; gap: 32px; padding: 0; border: 0; background: none; }
+  .menu a:not(.btn) { padding: 0; border: 0; color: var(--muted); font-size: .95rem; transition: color .2s ease; }
+  .menu a:not(.btn):hover { color: var(--ink); }
+  .menu .btn { margin: 0; min-height: 44px; padding: 0 22px; }
+}
+
+/* Hero */
+.hero { padding: clamp(48px, 8vw, 104px) 0 clamp(56px, 8vw, 96px); }
+.hero-grid { display: grid; gap: 56px; align-items: center; }
+@media (min-width: 900px) { .hero-grid { grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); } }
+.eyebrow { margin-bottom: 22px; font-weight: 700; font-size: .8125rem; letter-spacing: .2em; text-transform: uppercase; color: var(--hot); }
+h1 { font-weight: 800; font-size: clamp(2.6rem, 7.2vw, 5.75rem); }
+.lead { max-width: 34rem; margin-top: 28px; color: var(--muted); font-size: clamp(1.05rem, 1.6vw, 1.25rem); }
+.cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px; }
+.hero-art { display: flex; flex-direction: column; align-items: center; gap: 28px; }
+.hero-mark { width: min(100%, 440px); height: auto; color: var(--ink); overflow: visible; }
+.hero-mark use, .hero-mark polygon { fill: currentColor; }
+.hero-mark .trail { fill: var(--crimson); }
+.hero-mark .far { opacity: .5; }
+.slide { transform: translateX(6px); animation: jolt 5.5s cubic-bezier(.7, 0, .2, 1) infinite; }
+@keyframes jolt { 0%, 58% { transform: translateX(6px); } 64% { transform: translateX(17px); } 71% { transform: translateX(0); } 78%, 100% { transform: translateX(6px); } }
+.lockup { display: flex; flex-direction: column; align-items: center; gap: 12px; line-height: 1; }
+.lockup-name { font-weight: 800; font-size: clamp(1.7rem, 3.2vw, 2.3rem); letter-spacing: .26em; padding-left: .26em; }
+.lockup-sub { font-weight: 600; font-size: .75rem; letter-spacing: .46em; padding-left: .46em; color: var(--muted); }
+
+/* The cut word */
+.slice { position: relative; display: inline-block; isolation: isolate; line-height: 1; color: inherit; }
+.slice > span { position: absolute; left: 0; top: 0; white-space: nowrap; }
+.slice .bot { position: relative; display: inline-block; clip-path: inset(50% 0 0 0); }
+.slice .top { clip-path: inset(0 0 50% 0); transform: translateX(.07em); animation: jolt-word 5.5s cubic-bezier(.7, 0, .2, 1) infinite; }
+.slice .g1 { color: var(--ghost, var(--crimson)); transform: translateX(-.07em); z-index: -1; }
+.slice .g2 { color: var(--ghost, var(--crimson)); transform: translateX(-.14em); opacity: .5; z-index: -2; }
+.slice.still .top { animation: none; }
+@keyframes jolt-word { 0%, 58% { transform: translateX(.07em); } 64% { transform: translateX(.2em); } 71% { transform: translateX(0); } 78%, 100% { transform: translateX(.07em); } }
+
+/* Ticker */
+.ticker { border-block: 1px solid var(--line); background: var(--bg-alt); overflow: hidden; }
+.ticker-track { display: flex; width: max-content; animation: scroll 38s linear infinite; }
+.ticker:hover .ticker-track { animation-play-state: paused; }
+.ticker ul { display: flex; flex: none; margin: 0; padding: 0; list-style: none; }
+.ticker li { display: flex; align-items: center; padding: 22px 0; font-family: var(--display); font-weight: 700; font-size: 1.05rem; letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; }
+.ticker li::after { content: ""; margin-inline: 36px; border-block: 6px solid transparent; border-left: 10px solid var(--btn); }
+@keyframes scroll { to { transform: translateX(-50%); } }
+
+/* Sections */
+.section { padding: clamp(64px, 9vw, 120px) 0; }
+.sec-head { display: grid; gap: 18px; max-width: 46rem; margin-bottom: clamp(36px, 5vw, 64px); }
+.sec-head p { color: var(--muted); }
+.sec-head .eyebrow { margin: 0; }
+
+/* Services */
+.svc-grid { display: grid; grid-template-columns: 1fr; border-top: 1px solid var(--line); }
+.svc { padding: 36px 0 40px; border-bottom: 1px solid var(--line); }
+.svc svg { width: 36px; height: 36px; color: var(--hot); fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.svc h3 { margin: 22px 0 10px; font-weight: 700; font-size: 1.6rem; }
+.svc p { max-width: 30rem; color: var(--muted); }
+@media (min-width: 760px) {
+  .svc-grid { grid-template-columns: 1fr 1fr; }
+  .svc { padding: 48px 40px 52px; }
+  .svc:nth-child(odd) { padding-left: 0; border-right: 1px solid var(--line); }
+  .svc:nth-child(even) { padding-right: 0; }
+}
+
+/* Instagram preview */
+.work { background: var(--bg-alt); border-block: 1px solid var(--line); }
+.work-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 40px; }
+.work-head .sec-head { margin: 0; }
+.feed { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+@media (min-width: 760px) { .feed { grid-template-columns: repeat(3, 1fr); gap: 16px; } }
+.tile { position: relative; display: block; aspect-ratio: 4 / 5; overflow: hidden; border-radius: 14px; border: 1px solid var(--line); background: var(--bg); }
+.tile > svg, .tile > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.tile-hover { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; background: rgba(14, 15, 18, .78); color: var(--ink); font-weight: 700; font-size: .9rem; opacity: 0; transition: opacity .2s ease; }
+.tile-hover svg { width: 30px; height: 30px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; }
+.tile:hover .tile-hover, .tile:focus-visible .tile-hover { opacity: 1; }
+
+/* Process */
+.steps { display: grid; grid-template-columns: 1fr; gap: 40px; list-style: none; margin: 0; padding: 0; }
+.step { position: relative; padding-top: 28px; border-top: 2px solid var(--line); }
+.step::before { content: ""; position: absolute; top: -2px; left: 0; width: 56px; height: 2px; background: var(--btn); }
+.step-num { display: block; margin-bottom: 14px; font-family: var(--display); font-weight: 800; font-size: .95rem; letter-spacing: .1em; color: var(--hot); }
+.step h3 { margin-bottom: 10px; font-weight: 700; font-size: 1.6rem; }
+.step p { max-width: 24rem; color: var(--muted); }
+@media (min-width: 860px) { .steps { grid-template-columns: repeat(3, 1fr); gap: 48px; } }
+
+/* Packages */
+.pkg-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+@media (min-width: 900px) { .pkg-grid { grid-template-columns: repeat(3, 1fr); gap: 24px; } }
+.pkg { position: relative; display: flex; flex-direction: column; gap: 24px; padding: clamp(28px, 3vw, 40px); background: var(--bg-alt); border: 1px solid var(--line); border-radius: 20px; }
+.pkg::before { content: ""; position: absolute; top: -1px; left: clamp(28px, 3vw, 40px); width: 56px; height: 3px; background: var(--btn); }
+.pkg h3 { font-weight: 700; font-size: 1.35rem; }
+.pkg-price { font-family: var(--display); font-weight: 800; font-size: clamp(2.75rem, 4.4vw, 3.5rem); line-height: 1; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.pkg-per { margin-left: 6px; font-family: var(--body); font-weight: 600; font-size: 1rem; letter-spacing: 0; color: var(--muted); }
+.pkg ul { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
+.pkg li { display: flex; align-items: flex-start; gap: 12px; }
+.pkg li::before { content: ""; flex: none; margin-top: .55em; border-block: 5px solid transparent; border-left: 8px solid var(--hot); }
+.pkg .btn { margin-top: auto; }
+.trial { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 40px; margin-top: 24px; padding: clamp(24px, 3vw, 36px); border: 1px solid var(--btn); border-radius: 20px; }
+.trial-info { display: grid; gap: 10px; }
+.trial h3 { font-weight: 700; font-size: 1.35rem; }
+.trial-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; color: var(--muted); }
+.trial-price { font-family: var(--display); font-weight: 800; font-size: 2rem; line-height: 1; color: var(--ink); font-variant-numeric: tabular-nums; }
+.pkg-note { margin-top: 28px; color: var(--muted); }
+.pkg-note a { color: var(--ink); text-underline-offset: 4px; }
+[hidden] { display: none !important; }
+
+/* Game */
+.game-card { position: relative; width: 100%; max-width: 880px; aspect-ratio: 720 / 420; background: var(--bg-alt); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
+.game-card canvas { display: block; width: 100%; height: 100%; touch-action: pan-y; }
+.game-card canvas:focus-visible { outline-offset: -4px; }
+.game-overlay { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 24px; text-align: center; background: rgba(14, 15, 18, .84); }
+.game-overlay h3 { font-weight: 800; font-size: clamp(1.5rem, 3.5vw, 2.25rem); }
+.game-overlay p { max-width: 28rem; color: var(--muted); }
+.game-overlay .btn { margin-top: 6px; }
+.game-note { min-height: 1.65em; margin-top: 16px; color: var(--muted); font-size: .95rem; }
+.lb-form { display: grid; gap: 8px; width: min(100%, 26rem); text-align: left; }
+.lb-form label { font-size: .85rem; font-weight: 700; color: var(--muted); }
+.lb-row { display: flex; gap: 10px; }
+.lb-row input { flex: 1 1 auto; min-width: 0; min-height: 48px; padding: 0 14px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, .22); background: rgba(255, 255, 255, .06); color: var(--ink); font: inherit; font-size: 1rem; }
+.lb-row input:focus-visible { outline: 2px solid #C8102E; outline-offset: 2px; }
+.lb-row .btn { margin-top: 0; white-space: nowrap; }
+.lb-msg { min-height: 1.4em; margin: 0; font-size: .9rem; color: var(--muted); }
+.lb-msg.err { color: #FF8A95; }
+.lb { width: 100%; max-width: 880px; margin-top: 28px; padding: clamp(20px, 3vw, 28px); background: var(--bg-alt); border: 1px solid var(--line); border-radius: 20px; }
+.lb-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 14px; }
+.lb-head h3 { font-weight: 800; font-size: 1.35rem; }
+.lb-head span { color: var(--muted); font-size: .85rem; }
+.lb ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.lb li { display: grid; grid-template-columns: 2.2rem 1fr auto; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px; background: rgba(255, 255, 255, .03); font-variant-numeric: tabular-nums; }
+.lb li:nth-child(1) .lb-rank { color: #FF4D5E; }
+.lb li.me { outline: 1px solid #C8102E; }
+.lb-rank { font-weight: 800; color: var(--muted); }
+.lb-name { font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lb-score { font-weight: 800; }
+.lb-empty { color: var(--muted); margin: 0; }
+
+/* Closing panel */
+.cta { position: relative; overflow: hidden; background: var(--crimson); color: #fff; padding: clamp(72px, 10vw, 128px) 0; --ghost: #5E0A13; }
+.cta .wrap { position: relative; }
+.cta h2 { max-width: 14ch; font-weight: 800; font-size: clamp(2.5rem, 6.4vw, 5rem); }
+.cta .lead { max-width: 30rem; color: #FBE9EA; }
+.cta .cta-row { margin-top: 36px; }
+.mail { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 32px; font-weight: 600; }
+.mail a { text-underline-offset: 4px; overflow-wrap: anywhere; }
+.btn-copy { min-height: 44px; padding: 0 18px; background: none; border: 1px solid rgba(255, 255, 255, .6); border-radius: 999px; color: #fff; font: 700 .875rem/1 var(--body); cursor: pointer; transition: background-color .2s ease, border-color .2s ease; }
+.btn-copy:hover { background: rgba(255, 255, 255, .1); border-color: #fff; }
+
+/* Contact form */
+.contact-grid { display: grid; gap: 56px; align-items: start; }
+@media (min-width: 960px) { .contact-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 72px; } }
+.form-card { display: grid; gap: 20px; padding: clamp(24px, 3.5vw, 40px); background: var(--bg); color: var(--ink); border: 1px solid rgba(255, 255, 255, .14); border-radius: 20px; box-shadow: 0 30px 60px -30px rgba(0, 0, 0, .7); }
+.form-card h3 { font-weight: 700; font-size: 1.6rem; }
+.row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+.field { display: grid; gap: 8px; }
+.field label { font-weight: 700; font-size: .875rem; }
+.field input, .field select, .field textarea { width: 100%; min-height: 48px; padding: 12px 16px; background: var(--bg-alt); border: 1px solid #666B75; border-radius: 12px; color: var(--ink); font: 500 1rem/1.4 var(--body); transition: border-color .2s ease; }
+.field textarea { min-height: 140px; resize: vertical; }
+.field select { appearance: none; -webkit-appearance: none; padding-right: 44px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F4F2EE' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 16px center; background-size: 16px; }
+.field option { background: var(--bg-alt); color: var(--ink); }
+.field ::placeholder { color: #8C909A; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid var(--hot); outline-offset: 2px; border-color: var(--hot); }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.form-card .btn { width: 100%; }
+.form-status { min-height: 1.65em; color: var(--muted); font-size: .95rem; }
+.form-status.ok { color: var(--ink); }
+.form-status.err { color: var(--hot); }
+
+/* Footer */
+.site-footer { padding: 48px 0 40px; border-top: 1px solid var(--line); }
+.foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px; }
+.foot nav { display: flex; flex-wrap: wrap; gap: 12px 28px; }
+.foot nav a { color: var(--muted); text-decoration: none; font-weight: 600; font-size: .95rem; }
+.foot nav a:hover { color: var(--ink); }
+.legal { margin-top: 32px; color: var(--muted); font-size: .875rem; }
+
+/* Motion */
+.progress { position: absolute; left: 0; bottom: -1px; width: 100%; height: 3px; background: var(--btn); transform: scaleX(0); transform-origin: left; pointer-events: none; }
+@keyframes rise { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
+.hero .eyebrow { animation: rise .8s cubic-bezier(.2, .8, .2, 1) both; }
+.hero h1 { animation: rise .9s .08s cubic-bezier(.2, .8, .2, 1) both; }
+.hero .lead { animation: rise .9s .22s cubic-bezier(.2, .8, .2, 1) both; }
+.hero .cta-row { animation: rise .9s .34s cubic-bezier(.2, .8, .2, 1) both; }
+.hero-art { animation: rise 1s .15s cubic-bezier(.2, .8, .2, 1) both; }
+.hero-mark { transform: translate(var(--px, 0px), var(--py, 0px)); transition: transform .35s ease-out; }
+.hero-mark .tr1 { animation: trail-1 1.1s .5s cubic-bezier(.2, .8, .2, 1) backwards; }
+.hero-mark .tr2 { animation: trail-2 1.3s .5s cubic-bezier(.2, .8, .2, 1) backwards; }
+@keyframes trail-1 { from { transform: translateX(11px); } }
+@keyframes trail-2 { from { transform: translateX(22px); } }
+@keyframes jolt-once { 0% { transform: translateX(.07em); } 35% { transform: translateX(.24em); } 70% { transform: translateX(0); } 100% { transform: translateX(.07em); } }
+.slice.still.go .top { animation: jolt-once 1.2s cubic-bezier(.7, 0, .2, 1) .5s 1 both; }
+.btn-primary { position: relative; overflow: hidden; }
+.btn-primary::after { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, .32) 50%, transparent 70%); transform: translateX(-120%); transition: transform .7s ease; pointer-events: none; }
+.btn-primary:hover::after { transform: translateX(120%); }
+@media (min-width: 860px) {
+  .menu a:not(.btn) { position: relative; }
+  .menu a:not(.btn)::after { content: ""; position: absolute; left: 0; right: 0; bottom: -8px; height: 2px; background: var(--btn); transform: scaleX(0); transform-origin: left; transition: transform .3s ease; }
+  .menu a:not(.btn):hover::after, .menu a:not(.btn):focus-visible::after { transform: scaleX(1); }
+}
+.svc svg { transition: transform .35s cubic-bezier(.2, .8, .2, 1); }
+.svc h3 { transition: color .3s ease; }
+.svc:hover svg { transform: translateY(-4px) scale(1.1) rotate(-4deg); }
+.svc:hover h3 { color: var(--hot); }
+.tile { transition: transform .3s cubic-bezier(.2, .8, .2, 1), border-color .3s ease; }
+.tile > svg, .tile > img { transition: transform .6s cubic-bezier(.2, .8, .2, 1); }
+.tile:hover { transform: translateY(-4px); border-color: #4A4E57; }
+.tile:hover > svg, .tile:hover > img, .tile:focus-visible > svg, .tile:focus-visible > img { transform: scale(1.07); }
+.ring { transform-box: fill-box; transform-origin: center; animation: ring 2.4s ease-out infinite; }
+@keyframes ring { 0% { transform: scale(1); opacity: .9; } 100% { transform: scale(2.3); opacity: 0; } }
+.step::before { transition: width 1.1s cubic-bezier(.2, .8, .2, 1) var(--d, 0s); }
+.step.grown::before { width: 100%; }
+.pkg { transition: transform .3s cubic-bezier(.2, .8, .2, 1), border-color .3s ease, box-shadow .3s ease; }
+.pkg::before { transition: width .4s cubic-bezier(.2, .8, .2, 1); }
+.pkg:hover { transform: translateY(-6px); border-color: #4A4E57; box-shadow: 0 24px 48px -28px rgba(200, 16, 46, .6); }
+.pkg:hover::before { width: 96px; }
+.rv { opacity: .5; transform: translateY(32px); }
+.rv-in { opacity: 1; transform: none; transition: opacity .8s ease var(--d, 0s), transform .8s cubic-bezier(.2, .8, .2, 1) var(--d, 0s); }
+
+@media (prefers-reduced-motion: reduce) {
+  .slide, .slice .top, .slice.still.go .top, .hero .eyebrow, .hero h1, .hero .lead, .hero .cta-row, .hero-art, .hero-mark .tr1, .hero-mark .tr2, .ring { animation: none; }
+  .hero-mark, .pkg, .tile, .tile > svg, .tile > img, .svc svg, .btn-primary::after, .step::before { transition: none; }
+  .pkg:hover, .tile:hover, .tile:hover > svg, .tile:hover > img, .svc:hover svg { transform: none; }
+  .ticker-track { animation: none; flex-wrap: wrap; width: auto; padding-inline: var(--gutter); }
+  .ticker ul[aria-hidden="true"] { display: none; }
+  .ticker li { padding: 14px 0; }
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <path id="amg-A" fill-rule="evenodd" d="M60 12 L106 108 L84 108 L76 90 L44 90 L36 108 L14 108 Z M60 46 L70 72 L50 72 Z"/>
+    <clipPath id="amg-top"><rect x="-40" y="0" width="200" height="60"/></clipPath>
+    <clipPath id="amg-bot"><rect x="-40" y="66" width="200" height="60"/></clipPath>
+    <symbol id="amg-mark" viewBox="-10 6 124 108">
+      <use href="#amg-A" transform="translate(-22 0)" style="fill:var(--trail,#A8101E);opacity:.5"/>
+      <use href="#amg-A" transform="translate(-11 0)" style="fill:var(--trail,#A8101E)"/>
+      <polygon points="60,46 70,72 50,72" style="fill:var(--trail,#A8101E)"/>
+      <g clip-path="url(#amg-top)"><use href="#amg-A" transform="translate(6 0)" style="fill:currentColor"/></g>
+      <g clip-path="url(#amg-bot)"><use href="#amg-A" style="fill:currentColor"/></g>
+    </symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Amato Media Group, home">
+      <svg aria-hidden="true" focusable="false"><use href="#amg-mark"/></svg>
+      <span class="brand-text"><span class="brand-name">AMATO</span><span class="brand-sub">MEDIA GROUP</span></span>
+    </a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#process">Process</a>
+      <a href="#packages">Packages</a>
+      <a class="btn btn-primary" href="#contact">Start a project</a>
+    </nav>
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Digital media and growth studio</p>
+        <h1 id="hero-title">Content that moves your brand <span class="slice"><span class="g2" aria-hidden="true">forward</span><span class="g1" aria-hidden="true">forward</span><span class="top" aria-hidden="true">forward</span><span class="bot">forward</span></span>.</h1>
+        <p class="lead">Amato Media Group creates short-form video, social content and growth campaigns that get your business seen and remembered.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#contact">Start a project
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" href="#work">See our work</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <svg class="hero-mark" viewBox="-10 6 124 108" role="img" aria-label="Amato Media Group logo">
+          <g class="tr2"><use class="trail far" href="#amg-A" transform="translate(-22 0)"/></g>
+          <g class="tr1"><use class="trail" href="#amg-A" transform="translate(-11 0)"/></g>
+          <polygon class="trail" points="60,46 70,72 50,72"/>
+          <g clip-path="url(#amg-top)"><g class="slide"><use href="#amg-A"/></g></g>
+          <g clip-path="url(#amg-bot)"><use href="#amg-A"/></g>
+        </svg>
+        <div class="lockup" aria-hidden="true"><span class="lockup-name">AMATO</span><span class="lockup-sub">MEDIA GROUP</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-label="What we make">
+    <div class="ticker-track">
+      <ul>
+        <li>Short-form video</li><li>Social media</li><li>Paid growth</li><li>Brand identity</li>
+      </ul>
+      <ul aria-hidden="true">
+        <li>Short-form video</li><li>Social media</li><li>Paid growth</li><li>Brand identity</li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="section" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">What we do</p>
+        <h2 id="services-title">Everything your brand needs to be seen.</h2>
+        <p>One team for the content, the channels and the growth plan behind them.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg>
+          <h3>Content and video</h3>
+          <p>Reels, short-form video and photo content shot and edited for the feed.</p>
+        </article>
+        <article class="svc">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.7 7.1L4 20l1-4.2A8 8 0 1 1 21 12z"/></svg>
+          <h3>Social media management</h3>
+          <p>Planning, posting and community care, handled for you every week.</p>
+        </article>
+        <article class="svc">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>
+          <h3>Paid growth</h3>
+          <p>Ad campaigns built around your goals, tracked and tuned as results come in.</p>
+        </article>
+        <article class="svc">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 7-7 11-7-11z"/><path d="M12 3v9"/><circle cx="12" cy="13.5" r="1.5"/></svg>
+          <h3>Brand identity</h3>
+          <p>Logos and visual identity that look like one brand everywhere.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section work" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="work-head">
+        <div class="sec-head">
+          <p class="eyebrow">Our work</p>
+          <h2 id="work-title">Fresh from Instagram.</h2>
+          <p>New content lands on our Instagram first. Follow along to see what we are making.</p>
+        </div>
+        <a class="btn btn-ghost" href="https://www.instagram.com/amatomediagroup/" target="_blank" rel="noopener">Follow @amatomediagroup
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      </div>
+      <div class="feed" id="feed"></div>
+    </div>
+  </section>
+
+  <section class="section" id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">How we work</p>
+        <h2 id="process-title">From first call to steady growth.</h2>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num">01</span>
+          <h3>Talk</h3>
+          <p>A short call to learn your business, your audience and what you want to grow.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">02</span>
+          <h3>Plan</h3>
+          <p>We map out the content, the channels and a posting schedule around your goals.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">03</span>
+          <h3>Launch and grow</h3>
+          <p>We create and publish, then watch what works and keep improving it.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="packages" aria-labelledby="packages-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Pricing</p>
+        <h2 id="packages-title">Our monthly packages.</h2>
+        <p>We offer three packages depending on how much content you would like each month.</p>
+      </div>
+      <div class="pkg-grid">
+        <article class="pkg">
+          <h3>Starter Package</h3>
+          <p class="pkg-price"><span class="num" data-count="500">$500</span><span class="pkg-per">/ month</span></p>
+          <ul>
+            <li>1 shoot per month</li>
+            <li>2–3 edited videos</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact" data-package="starter">Choose Starter</a>
+        </article>
+        <article class="pkg">
+          <h3>Growth Package</h3>
+          <p class="pkg-price"><span class="num" data-count="800">$800</span><span class="pkg-per">/ month</span></p>
+          <ul>
+            <li>2 shoots per month</li>
+            <li>4–6 edited videos</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact" data-package="growth">Choose Growth</a>
+        </article>
+        <article class="pkg">
+          <h3>Premium Package</h3>
+          <p class="pkg-price"><span class="num" data-count="1200">$1,200</span><span class="pkg-per">/ month</span></p>
+          <ul>
+            <li>3 shoots per month</li>
+            <li>8 edited videos</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact" data-package="premium">Choose Premium</a>
+        </article>
+      </div>
+      <div class="trial">
+        <div class="trial-info">
+          <h3>One-time trial shoot</h3>
+          <p class="trial-meta"><span class="trial-price num" data-count="750">$750</span> 1 shoot and 4 edited videos</p>
+        </div>
+        <a class="btn btn-primary" href="#contact" data-package="trial">Book a trial shoot</a>
+      </div>
+      <p class="pkg-note">Need something different? <a href="#contact" data-package="custom">Ask for a custom package</a>.</p>
+    </div>
+  </section>
+
+  <section class="cta" id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact-grid">
+      <div class="contact-copy">
+      <h2 id="contact-title">Ready to move <span class="slice still"><span class="g2" aria-hidden="true">forward</span><span class="g1" aria-hidden="true">forward</span><span class="top" aria-hidden="true">forward</span><span class="bot">forward</span></span>?</h2>
+      <p class="lead">Tell us what you want to build. Fill in the form, email us, or send a message on Instagram.</p>
+      <div class="cta-row">
+        <a class="btn btn-light" href="https://ig.me/m/amatomediagroup" target="_blank" rel="noopener">Message us on Instagram
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-outline-light" href="https://www.instagram.com/amatomediagroup/" target="_blank" rel="noopener">View our profile</a>
+      </div>
+      <p class="mail">Email us at <a href="mailto:andrew@amatomediagroup.com" data-email-link data-email-text>andrew@amatomediagroup.com</a> <button class="btn-copy" id="copy-email" type="button">Copy</button></p>
+      </div>
+      <form class="form-card" id="contact-form" aria-labelledby="form-title">
+        <h3 id="form-title">Send us a message</h3>
+        <div class="row">
+          <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        </div>
+        <div class="field">
+          <label for="f-package">Package</label>
+          <select id="f-package" name="package" required aria-controls="custom-wrap">
+            <option value="" disabled selected>Select a package</option>
+            <option value="starter">Starter Package</option>
+            <option value="growth">Growth Package</option>
+            <option value="premium">Premium Package</option>
+            <option value="trial">One-time trial shoot</option>
+            <option value="custom">Custom</option>
+          </select>
+        </div>
+        <div class="field" id="custom-wrap" hidden>
+          <label for="f-custom">Describe your custom package</label>
+          <input id="f-custom" name="custom" type="text" maxlength="300" placeholder="Shoots, videos, platforms, anything else">
+        </div>
+        <div class="field"><label for="f-message">Message</label><textarea id="f-message" name="message" rows="5" placeholder="Tell us about your brand and what you want to grow." required></textarea></div>
+        <div class="hp" aria-hidden="true"><label for="f-website">Leave this empty</label><input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <button class="btn btn-primary" id="send-btn" type="submit">Send message
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+  <section class="section game" id="play" aria-labelledby="play-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Take a break</p>
+        <h2 id="play-title">Catch the content.</h2>
+        <p>Catch every post before it hits the ground and build a combo. Dodge the spam.</p>
+      </div>
+      <div class="game-card" id="game">
+        <canvas id="game-canvas" width="720" height="420" tabindex="0" aria-label="Catch the content game. Move left and right with the arrow keys, or drag, to catch posts and avoid spam."></canvas>
+        <div class="game-overlay" id="game-overlay">
+          <h3 id="game-title">Catch the content</h3>
+          <p id="game-msg">Move with the arrow keys, or drag on your phone. Catch posts, dodge spam.</p>
+          <form class="lb-form" id="lb-form" hidden novalidate>
+            <label for="lb-name">Your name for the leaderboard</label>
+            <div class="lb-row">
+              <input id="lb-name" name="name" type="text" maxlength="12" autocomplete="nickname" spellcheck="false" placeholder="2 to 12 characters">
+              <button class="btn btn-primary" id="lb-save" type="submit">Save score</button>
+            </div>
+            <p class="lb-msg" id="lb-msg" role="status" aria-live="polite"></p>
+          </form>
+          <button class="btn btn-primary" id="game-start" type="button">Start game</button>
+        </div>
+      </div>
+      <div class="lb" aria-labelledby="lb-title">
+        <div class="lb-head"><h3 id="lb-title">Leaderboard</h3><span>Top 10</span></div>
+        <ol id="lb-list"></ol>
+        <p class="lb-empty" id="lb-empty">Loading scores…</p>
+      </div>
+      <p class="game-note" id="game-status" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="#top" aria-label="Amato Media Group, back to top">
+        <svg aria-hidden="true" focusable="false"><use href="#amg-mark"/></svg>
+        <span class="brand-text"><span class="brand-name">AMATO</span><span class="brand-sub">MEDIA GROUP</span></span>
+      </a>
+      <nav aria-label="Footer">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#packages">Packages</a>
+        <a href="#contact">Contact</a>
+        <a href="#play">Play</a>
+        <a href="mailto:andrew@amatomediagroup.com" data-email-link>Email</a>
+        <a href="https://www.instagram.com/amatomediagroup/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+    </div>
+    <p class="legal">&copy; 2026 Amato Media Group. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  /* ---- Edit these settings when you add content ---- */
+  var INSTAGRAM_URL = "https://www.instagram.com/amatomediagroup/";
+  var CONTACT_EMAIL = "andrew@amatomediagroup.com";
+  var FORM_ENDPOINT = "";   /* Optional. Paste a form-service URL (for example https://formspree.io/f/xxxx) to send messages straight to your inbox. Leave empty to open the visitor's email app instead. */
+  var POSTS = [
+    { url: "https://www.instagram.com/p/DgWnhpphn8o/", img: "post-1.jpg", alt: "Amato Media Group launch post: Your business, made for the scroll." }
+  ];           /* Add up to 6: { url: "https://www.instagram.com/p/XXXX/", img: "images/post-1.jpg", alt: "What the post shows" } */
+
+  var IG_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>';
+  var feed = document.getElementById("feed");
+  var overlay = '<span class="tile-hover" aria-hidden="true">' + IG_ICON + '<span>View on Instagram</span></span>';
+  var html = "";
+  if (POSTS.length) {
+    POSTS.slice(0, 6).forEach(function (p) {
+      html += '<a class="tile" href="' + p.url + '" target="_blank" rel="noopener"><img src="' + p.img + '" alt="' + (p.alt || "Amato Media Group on Instagram") + '" loading="lazy">' + overlay + '</a>';
+    });
+  }
+  feed.innerHTML = html;
+
+  document.querySelectorAll("[data-email-text]").forEach(function (el) { el.textContent = CONTACT_EMAIL; });
+  document.querySelectorAll("[data-email-link]").forEach(function (el) { el.setAttribute("href", "mailto:" + CONTACT_EMAIL); });
+
+  var copyBtn = document.getElementById("copy-email");
+  copyBtn.addEventListener("click", function () {
+    var done = function (ok) {
+      copyBtn.textContent = ok ? "Copied" : "Copy failed";
+      setTimeout(function () { copyBtn.textContent = "Copy"; }, 2500);
+    };
+    try {
+      navigator.clipboard.writeText(CONTACT_EMAIL).then(function () { done(true); }, function () { done(false); });
+    } catch (err) { done(false); }
+  });
+
+  var form = document.getElementById("contact-form");
+  var status = document.getElementById("form-status");
+  var sendBtn = document.getElementById("send-btn");
+  var pkg = document.getElementById("f-package");
+  var customWrap = document.getElementById("custom-wrap");
+  var customInput = document.getElementById("f-custom");
+  function syncCustom() {
+    var on = pkg.value === "custom";
+    customWrap.hidden = !on;
+    customInput.required = on;
+    if (!on) customInput.value = "";
+  }
+  pkg.addEventListener("change", syncCustom);
+  document.querySelectorAll("[data-package]").forEach(function (link) {
+    link.addEventListener("click", function () { pkg.value = link.getAttribute("data-package"); syncCustom(); });
+  });
+  function say(msg, kind) { status.textContent = msg; status.className = "form-status" + (kind ? " " + kind : ""); }
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var data = new FormData(form);
+    if (data.get("website")) { form.reset(); syncCustom(); say("Thanks. We got your message.", "ok"); return; }
+    var name = data.get("name"), email = data.get("email"), message = data.get("message");
+    var pkgLabel = pkg.options[pkg.selectedIndex].text;
+    var custom = String(data.get("custom") || "").trim();
+    data.set("package", pkgLabel);
+    if (FORM_ENDPOINT) {
+      sendBtn.disabled = true;
+      say("Sending...");
+      fetch(FORM_ENDPOINT, { method: "POST", body: data, headers: { Accept: "application/json" } })
+        .then(function (r) {
+          if (!r.ok) throw new Error("status " + r.status);
+          form.reset();
+          syncCustom();
+          say("Thanks, " + name + ". We got your message and will reply to " + email + ".", "ok");
+        })
+        .catch(function () { say("Your message did not send. Please email " + CONTACT_EMAIL + " instead.", "err"); })
+        .then(function () { sendBtn.disabled = false; });
+      return;
+    }
+    var body = "Name: " + name + "\nEmail: " + email + "\nPackage: " + pkgLabel + (pkg.value === "custom" ? "\nCustom request: " + custom : "") + "\n\n" + message;
+    window.location.href = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent("Website inquiry from " + name) + "&body=" + encodeURIComponent(body);
+    say("Your email app should open with this message ready to send. If nothing opens, email " + CONTACT_EMAIL + " directly.");
+  });
+
+  var btn = document.getElementById("menu-btn");
+  var menu = document.getElementById("menu");
+  function setMenu(open) {
+    menu.classList.toggle("open", open);
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  btn.addEventListener("click", function () { setMenu(!menu.classList.contains("open")); });
+  menu.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && menu.classList.contains("open")) { setMenu(false); btn.focus(); }
+  });
+
+  /* ---- Motion ---- */
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  var bar = document.getElementById("progress");
+  var ticking = false;
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(function () {
+      var h = document.documentElement.scrollHeight - window.innerHeight;
+      bar.style.transform = "scaleX(" + (h > 0 ? Math.min(window.scrollY / h, 1) : 0) + ")";
+      ticking = false;
+    });
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  function countUp(el) {
+    var to = Number(el.getAttribute("data-count")), start = null;
+    function frame(ts) {
+      if (start === null) start = ts;
+      var p = Math.min((ts - start) / 1100, 1), eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = "$" + Math.round(to * eased).toLocaleString("en-US");
+      if (p < 1) requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+
+  if (!reduce && "IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var el = en.target;
+        io.unobserve(el);
+        el.classList.add("rv-in");
+        if (el.classList.contains("step")) el.classList.add("grown");
+        el.querySelectorAll(".num").forEach(countUp);
+        var cut = el.querySelector(".slice.still");
+        if (cut) cut.classList.add("go");
+        setTimeout(function () { el.classList.remove("rv", "rv-in"); el.style.removeProperty("--d"); }, 1600);
+      });
+    }, { threshold: 0.15, rootMargin: "0px 0px -6% 0px" });
+
+    document.querySelectorAll(".sec-head, .svc, .tile, .step, .pkg, .trial, .pkg-note, .contact-copy, .form-card").forEach(function (el) {
+      if (el.getBoundingClientRect().top < window.innerHeight) return;
+      var i = Array.prototype.indexOf.call(el.parentNode.children, el);
+      el.style.setProperty("--d", Math.min(i, 5) * 0.08 + "s");
+      el.classList.add("rv");
+      io.observe(el);
+    });
+  }
+
+  var heroEl = document.querySelector(".hero");
+  var heroMark = document.querySelector(".hero-mark");
+  if (!reduce && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    heroEl.addEventListener("pointermove", function (e) {
+      var r = heroEl.getBoundingClientRect();
+      heroMark.style.setProperty("--px", ((e.clientX - r.left) / r.width - 0.5) * 28 + "px");
+      heroMark.style.setProperty("--py", ((e.clientY - r.top) / r.height - 0.5) * 20 + "px");
+    });
+    heroEl.addEventListener("pointerleave", function () {
+      heroMark.style.setProperty("--px", "0px");
+      heroMark.style.setProperty("--py", "0px");
+    });
+  }
+})();
+</script>
+<script>
+(function () {
+  var card = document.getElementById("game");
+  var cv = document.getElementById("game-canvas");
+  var ctx = cv.getContext("2d");
+  var overlay = document.getElementById("game-overlay");
+  var startBtn = document.getElementById("game-start");
+  var titleEl = document.getElementById("game-title");
+  var msgEl = document.getElementById("game-msg");
+  var statusEl = document.getElementById("game-status");
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var TAU = Math.PI * 2, S = 0.95;
+  var A = new Path2D("M60 12 L106 108 L84 108 L76 90 L44 90 L36 108 L14 108 Z M60 46 L70 72 L50 72 Z");
+  var W = 720, H = 420, dpr = 1, ptop = 0;
+  var state = "idle", visible = true, last = 0;
+  var px = 360, targetX = 360;
+  var items = [], bits = [], keys = { left: false, right: false };
+  var score = 0, lives = 3, streak = 0, level = 1, spawnT = 0, flash = 0, best = 0, playMs = 0;
+  try { best = Number(localStorage.getItem("amg-best")) || 0; } catch (e) {}
+
+  function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
+  function mult() { return Math.min(1 + Math.floor(streak / 5), 5); }
+
+  function layout() {
+    W = 720;
+    H = card.clientWidth < 560 ? 760 : 420;
+    card.style.aspectRatio = W + " / " + H;
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    cv.width = Math.round(W * dpr);
+    cv.height = Math.round(H * dpr);
+    ptop = H - 18 - 96 * S;
+    px = targetX = W / 2;
+  }
+
+  function roundRect(x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
+
+  function drawA(x, top, scale, trails, alpha) {
+    ctx.save();
+    ctx.globalAlpha = alpha;
+    ctx.translate(x - 60 * scale, top - 12 * scale);
+    ctx.scale(scale, scale);
+    if (trails) {
+      ctx.fillStyle = "#A8101E";
+      ctx.save(); ctx.translate(-22, 0); ctx.globalAlpha = alpha * 0.5; ctx.fill(A, "evenodd"); ctx.restore();
+      ctx.save(); ctx.translate(-11, 0); ctx.fill(A, "evenodd"); ctx.restore();
+      ctx.beginPath(); ctx.moveTo(60, 46); ctx.lineTo(70, 72); ctx.lineTo(50, 72); ctx.closePath(); ctx.fill();
+    }
+    ctx.fillStyle = "#F4F2EE";
+    ctx.fill(A, "evenodd");
+    ctx.restore();
+  }
+
+  function drawItem(it) {
+    ctx.save();
+    ctx.translate(it.x, it.y);
+    if (it.type === "post") {
+      roundRect(-16, -16, 32, 32, 8);
+      ctx.fillStyle = "#C8102E"; ctx.fill();
+      ctx.beginPath(); ctx.moveTo(-5, -8); ctx.lineTo(9, 0); ctx.lineTo(-5, 8); ctx.closePath();
+      ctx.fillStyle = "#fff"; ctx.fill();
+    } else if (it.type === "viral") {
+      ctx.beginPath(); ctx.arc(0, 0, 20, 0, TAU);
+      ctx.fillStyle = "#F4F2EE"; ctx.fill();
+      ctx.beginPath(); ctx.moveTo(-6, -10); ctx.lineTo(11, 0); ctx.lineTo(-6, 10); ctx.closePath();
+      ctx.fillStyle = "#C8102E"; ctx.fill();
+    } else {
+      ctx.rotate(it.rot);
+      roundRect(-14, -14, 28, 28, 4);
+      ctx.fillStyle = "#3A3E47"; ctx.fill();
+      ctx.lineWidth = 2; ctx.strokeStyle = "#6B7078"; ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(-7, -7); ctx.lineTo(7, 7); ctx.moveTo(7, -7); ctx.lineTo(-7, 7);
+      ctx.lineWidth = 3; ctx.lineCap = "round"; ctx.strokeStyle = "#FF4D5E"; ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  function render() {
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.fillStyle = "#14161B";
+    ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = "#2A2D34";
+    ctx.fillRect(0, H - 18, W, 2);
+
+    var k;
+    for (k = 0; k < items.length; k++) drawItem(items[k]);
+    for (k = 0; k < bits.length; k++) {
+      var b = bits[k];
+      ctx.globalAlpha = Math.max(b.life, 0);
+      ctx.fillStyle = b.c;
+      ctx.fillRect(b.x - 3, b.y - 3, 6, 6);
+    }
+    ctx.globalAlpha = 1;
+    drawA(px, ptop, S, true, 1);
+
+    var u = H > W ? 1.45 : 1;
+    ctx.textBaseline = "top";
+    ctx.font = "800 " + Math.round(22 * u) + "px Manrope, system-ui, sans-serif";
+    ctx.fillStyle = "#F4F2EE";
+    ctx.textAlign = "left";
+    ctx.fillText("Reach " + score, 20, 16);
+    ctx.font = "700 " + Math.round(13 * u) + "px Manrope, system-ui, sans-serif";
+    ctx.fillStyle = "#B4B7BF";
+    ctx.fillText("Level " + level + "   Best " + best, 20, 16 + Math.round(30 * u));
+    if (mult() > 1) {
+      ctx.textAlign = "center";
+      ctx.font = "800 " + Math.round(22 * u) + "px Manrope, system-ui, sans-serif";
+      ctx.fillStyle = "#FF4D5E";
+      ctx.fillText("x" + mult() + " combo", W / 2, 16 + Math.round(40 * (u - 1)));
+    }
+    for (k = 0; k < 3; k++) drawA(W - 28 - (2 - k) * 30 * u, 18, 0.24 * u, false, k < lives ? 1 : 0.22);
+    if (flash > 0 && !reduce) {
+      ctx.fillStyle = "rgba(200,16,46," + (flash * 0.28).toFixed(3) + ")";
+      ctx.fillRect(0, 0, W, H);
+    }
+  }
+
+  function burst(x, y, colors) {
+    if (reduce) return;
+    for (var n = 0; n < 9; n++) {
+      var a = Math.random() * TAU, v = 80 + Math.random() * 180;
+      bits.push({ x: x, y: y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 80, life: 1, c: colors[n % colors.length] });
+    }
+  }
+
+  function spawn() {
+    var r = Math.random(), spamP = Math.min(0.14 + level * 0.02, 0.32);
+    var type = r < spamP ? "spam" : (r < spamP + 0.09 ? "viral" : "post");
+    var rad = type === "viral" ? 20 : 16;
+    items.push({ type: type, x: rad + 8 + Math.random() * (W - 2 * rad - 16), y: -rad, vy: 150 + (level - 1) * 24 + Math.random() * 70, r: rad, rot: Math.random() * TAU });
+  }
+
+  function caught(it) {
+    var dy = it.y - ptop;
+    if (dy < -it.r * 0.5 || dy > 96 * S + it.r) return false;
+    var half = Math.max(0, dy) * 0.479;
+    return Math.abs(it.x - px) <= half + it.r * 0.75;
+  }
+
+  function update(dt) {
+    if (keys.left) targetX -= 560 * dt;
+    if (keys.right) targetX += 560 * dt;
+    targetX = clamp(targetX, 40, W - 40);
+    px += (targetX - px) * Math.min(dt * 16, 1);
+
+    spawnT -= dt;
+    if (spawnT <= 0) { spawn(); spawnT = Math.max(0.32, 0.85 - (level - 1) * 0.06); }
+
+    for (var k = items.length - 1; k >= 0; k--) {
+      var it = items[k];
+      it.y += it.vy * dt;
+      it.rot += dt * 2;
+      if (caught(it)) {
+        items.splice(k, 1);
+        if (it.type === "spam") {
+          lives -= 1; streak = 0; flash = 1;
+          burst(it.x, it.y, ["#3A3E47", "#FF4D5E"]);
+        } else {
+          score += (it.type === "viral" ? 30 : 10) * mult();
+          streak += 1;
+          burst(it.x, it.y, ["#C8102E", "#F4F2EE"]);
+        }
+        level = 1 + Math.floor(score / 150);
+      } else if (it.y > H + 40) {
+        items.splice(k, 1);
+        if (it.type !== "spam") streak = 0;
+      }
+    }
+    for (k = bits.length - 1; k >= 0; k--) {
+      var b = bits[k];
+      b.x += b.vx * dt; b.y += b.vy * dt; b.vy += 500 * dt; b.life -= dt * 2;
+      if (b.life <= 0) bits.splice(k, 1);
+    }
+    flash = Math.max(0, flash - dt * 3);
+    if (lives <= 0) end();
+  }
+
+  function frame(now) {
+    if (state !== "playing") return;
+    requestAnimationFrame(frame);
+    var dt = Math.min((now - last) / 1000, 0.05);
+    last = now;
+    if (!visible || document.hidden) return;
+    playMs += dt * 1000;
+    update(dt);
+    render();
+  }
+
+  function start() {
+    layout();
+    items = []; bits = []; score = 0; lives = 3; streak = 0; level = 1; spawnT = 0.4; flash = 0; playMs = 0;
+    lbForm.hidden = true;
+    keys.left = keys.right = false;
+    statusEl.textContent = "";
+    overlay.hidden = true;
+    state = "playing";
+    cv.focus({ preventScroll: true });
+    last = performance.now();
+    requestAnimationFrame(frame);
+  }
+
+  function end() {
+    state = "over";
+    keys.left = keys.right = false;
+    var fresh = score > best;
+    if (fresh) {
+      best = score;
+      try { localStorage.setItem("amg-best", String(best)); } catch (e) {}
+    }
+    render();
+    titleEl.textContent = "Game over";
+    msgEl.textContent = "You reached " + score + ". " + (fresh && score > 0 ? "That is a new best." : "Best: " + best + ".");
+    startBtn.textContent = "Play again";
+    overlay.hidden = false;
+    statusEl.textContent = "Game over. Reach " + score + ". Best " + best + ".";
+    if (score > 0) {
+      lbScore = score; lbMs = Math.round(playMs);
+      lbForm.hidden = false; lbMsg.textContent = ""; lbMsg.className = "lb-msg"; lbSave.disabled = false;
+      try { lbName.value = localStorage.getItem("amg-name") || ""; } catch (e) {}
+      lbName.focus({ preventScroll: true });
+    } else {
+      lbForm.hidden = true;
+      startBtn.focus({ preventScroll: true });
+    }
+  }
+
+  /* ---- Leaderboard ---- */
+  var lbForm = document.getElementById("lb-form");
+  var lbName = document.getElementById("lb-name");
+  var lbSave = document.getElementById("lb-save");
+  var lbMsg = document.getElementById("lb-msg");
+  var lbList = document.getElementById("lb-list");
+  var lbEmpty = document.getElementById("lb-empty");
+  var lbScore = 0, lbMs = 0, myName = "";
+  var filterP = null;
+  function getFilter() { if (!filterP) filterP = import("/name-filter.mjs").catch(function () { return null; }); return filterP; }
+
+  function showBoard(scores) {
+    lbList.textContent = "";
+    if (!scores || !scores.length) { lbEmpty.textContent = "No scores yet. Be the first on the board."; lbEmpty.hidden = false; return; }
+    lbEmpty.hidden = true;
+    scores.forEach(function (e, i) {
+      var li = document.createElement("li");
+      if (myName && e.name.toLowerCase() === myName.toLowerCase()) li.className = "me";
+      var r = document.createElement("span"); r.className = "lb-rank"; r.textContent = String(i + 1);
+      var n = document.createElement("span"); n.className = "lb-name"; n.textContent = e.name;
+      var sc = document.createElement("span"); sc.className = "lb-score"; sc.textContent = Number(e.score).toLocaleString();
+      li.appendChild(r); li.appendChild(n); li.appendChild(sc);
+      lbList.appendChild(li);
+    });
+  }
+
+  function loadBoard() {
+    fetch("/api/leaderboard", { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
+      .then(function (d) { showBoard(d.scores); })
+      .catch(function () { lbEmpty.textContent = "The leaderboard is taking a break. Try again soon."; lbEmpty.hidden = false; });
+  }
+
+  function say(t, err) { lbMsg.textContent = t; lbMsg.className = err ? "lb-msg err" : "lb-msg"; }
+
+  lbForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var raw = lbName.value;
+    getFilter().then(function (mod) {
+      if (mod) {
+        var c = mod.checkName(raw);
+        if (!c.ok) { say(c.reason, true); lbName.focus(); return; }
+        raw = c.name;
+      }
+      lbSave.disabled = true;
+      say("Saving…");
+      fetch("/api/leaderboard", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ name: raw, score: lbScore, ms: lbMs }) })
+        .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
+        .then(function (res) {
+          if (!res.ok) { say(res.d.error || "Could not save that score.", true); lbSave.disabled = false; return; }
+          myName = raw;
+          try { localStorage.setItem("amg-name", raw); } catch (e2) {}
+          showBoard(res.d.scores);
+          say(res.d.rank ? "Saved. You are #" + res.d.rank + " on the board." : "Saved. Not in the top 10 yet, keep going.");
+          startBtn.focus({ preventScroll: true });
+        })
+        .catch(function () { say("Could not reach the leaderboard. Try again.", true); lbSave.disabled = false; });
+    });
+  });
+
+  try { myName = localStorage.getItem("amg-name") || ""; } catch (e) {}
+  loadBoard();
+
+  function setTarget(e) {
+    var rect = cv.getBoundingClientRect();
+    targetX = clamp((e.clientX - rect.left) / rect.width * W, 40, W - 40);
+  }
+
+  startBtn.addEventListener("click", start);
+  cv.addEventListener("pointermove", function (e) { if (state === "playing") setTarget(e); });
+  cv.addEventListener("pointerdown", function (e) { if (state === "playing") setTarget(e); });
+  cv.addEventListener("keydown", function (e) {
+    if (state !== "playing") return;
+    if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") { keys.left = true; e.preventDefault(); }
+    else if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") { keys.right = true; e.preventDefault(); }
+  });
+  cv.addEventListener("keyup", function (e) {
+    if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") keys.left = false;
+    else if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") keys.right = false;
+  });
+  cv.addEventListener("blur", function () { keys.left = keys.right = false; });
+  window.addEventListener("resize", function () { if (state !== "playing") { layout(); render(); } });
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (en) { visible = en[0].isIntersecting; }, { threshold: 0.1 }).observe(card);
+  }
+
+  layout();
+  render();
+})();
+</script>
+</body>
+</html>
