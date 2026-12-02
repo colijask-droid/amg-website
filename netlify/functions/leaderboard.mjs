@@ -1,7 +1,7 @@
 import { getStore } from "@netlify/blobs";
 import { checkName } from "../../public/name-filter.mjs";
 
-const KEY = "top-v2"; // v2: board reset 2026-11-30 (cleared test entry) - empty board for launch
+const KEY = "top";
 const SIZE = 10;
 const MAX_SCORE = 100000;
 const MAX_PER_SECOND = 200; // the fastest plausible scoring rate in the game
@@ -15,7 +15,8 @@ const json = (body, status = 200) =>
 
 async function readTop(store) {
   const data = await store.get(KEY, { type: "json" });
-  return Array.isArray(data) ? data : [];
+  // Hide the one test entry saved during setup (AMG, 10 points, 2026-11-30).
+  return Array.isArray(data) ? data.filter((e) => !(e.name === "AMG" && e.score === 10)) : [];
 }
 
 async function ipKey(ip) {
